@@ -1,5 +1,6 @@
 ## Khái Quát về quy trình phát triển phần mềm
 Trong một chu trình làm việc của phần mềm là một nhóm các sự kiện hoặc công việc được kết nối với nhau theo một chuỗi. Nhưng nó phức tạp hơn một chút vì mỗi giai đoạn sẽ phụ thuộc vào đầu ra của giai đoạn trước. Nếu đầu ra của bất kỳ giai đoạn nào thất bại, giai đoạn tiếp theo cũng sẽ thất bại. 
+
 CI /CD cũng tương tự như vậy nhưng nó nhanh và tự động hóa: Bắt đầu xây dựng mã, thử nghiệm tự động và triển khai tự động đến môi trường dàn dựng hoặc sản phẩm. Đó là một đường truyền phức tạp, nhưng cực kỳ nhanh.
 ## Tìm hiểu về CI
 Continuous Integration – CI được hiểu là « tích hợp liên tục » là quá trình cho phép các nhà phát triển phần mềm tích hợp các code mới vào repo ban đầu. Đồng thời chia sẻ chúng trong suốt quá trình làm việc. Cùng với đó, CI tự động hóa cũng cho phép phát hiện bất kỳ lỗi ở bất kì giai đoạn đầu nào để commit các vấn đề được giải quyết ngay lập tức khi nó xảy ra.
