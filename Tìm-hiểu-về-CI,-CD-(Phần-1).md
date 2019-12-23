@@ -47,7 +47,7 @@ Do quá trình thực hiện đã diễn ra tự động hóa trong quá trình 
 - Tư động triển khai code
 - Thời gian giải quyết nhanh hơn
 - Nhiều công cụ hỗ trợ
-## Một số công cụ hỗ trợ xây dựng CI/Cd
+## Một số công cụ hỗ trợ xây dựng CI/CD
 - Jenkins
 - Bamboo
 - TeamCity
