@@ -1,0 +1,2 @@
+Trong quá trình tìm hiểu về CI và CD, tại bài viết trước tôi đã trình bày về phần 1 tìm hiểu về các khái niệm cơ bản trong CI, CD trước khi đi vào setup CI, CD sử dụng CI Circle vào trong project Laravel cụ thể. Theo yêu cầu để setup được Circle thì cần sử dụng Docker, nên trong bài viết này tôi sẽ trình bày về docker để có thể nắm bắt được các khái niệm và cách dụng từ đó có thể bắt tay vào setup được Circle CI cho project Laravel.
+ ## Docker là gì ?
