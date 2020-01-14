@@ -47,3 +47,11 @@ Từ một Image ta có thể khởi tạo cả chục, trăm container.Mỗi pr
 Do đó khi chạy project trên ta sẽ cần tạo 2 container: 1 là container Ubuntu, 1 container PHP7.2
 
 ## Port
+
+Vì môi trường trong Docker độc lập hoàn toàn so với môi trường gốc. Nên để có thể sử dụng được ứng dụng chạy trong Docker thì ta cần mở port từ Docker để bên ngoài có thể gọi vào được. Tức là ta sẽ mở 1 port ở hệ điều hành gốc, sau đó điều hướng tới port được ở trong Docker. Như thế ta mới có thể gọi đến ứng dụng chạy trong Docker được
+
+## Volume
+
+Vì môi trường Docker độc lập nên hệ thống file của ứng dụng chạy trong Docker cũng độc lập, mà thực tế thì hầu như ta luôn cần lưu lại file: lưu trữ DB, lưu trữ log, ảnh,... Do đó để môi trường gốc truy cập được vào file system của ứng dụng chạy trong Docker thì ta cần tới Volume
+
+Dùng Volume để môi trường gốc có thể nói cho Docker biết rằng: nếu anh có sinh ra file log mới thì anh nhớ lưu cho anh xong thì nhớ tạo 1 "hình chiếu" của file log cho tôi nhé, khi tôi sửa/xóa ở bên tôi (bên ngoài), hoặc anh sửa/xóa ở bên anh thì file log đó đều phải mất ở cả 2 môi trường (gọi đúng thuật ngữ thì là mount từ môi trường ngoài vào trong Docker)
