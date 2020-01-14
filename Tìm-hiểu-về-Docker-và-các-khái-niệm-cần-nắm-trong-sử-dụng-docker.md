@@ -23,7 +23,7 @@ Với Docker thì nó đã giải quyết được những khó khăn đó, dock
 
 Nhờ các lợi ích to lớn mà docker mang lại khiến nó đang được rất nhiều nền tảng sử dụng, tiêu biểu có thể kể đến
 
-*CI/CD: Đây là dịch vụ chó phép kiểm tra, tích hợp, deploy code lên server một cách nhanh chóng. Trong bài tiếp theo mình sẽ sử dụng docker để setup Circle CI vào project Laravel
+* CI/CD: Đây là dịch vụ chó phép kiểm tra, tích hợp, deploy code lên server một cách nhanh chóng. Trong bài tiếp theo mình sẽ sử dụng docker để setup Circle CI vào project Laravel
  
 * Kubernetes: Tool để quản lý các project chạy bằng Docker, tự động Heal khi có lỗi, tự động scale, tự động deploy
 ngoài ra còn rất nhiều dịch vụ khác, mọi người có thể `search google` để tìm hiểu thêm.
@@ -55,3 +55,55 @@ Vì môi trường trong Docker độc lập hoàn toàn so với môi trường
 Vì môi trường Docker độc lập nên hệ thống file của ứng dụng chạy trong Docker cũng độc lập, mà thực tế thì hầu như ta luôn cần lưu lại file: lưu trữ DB, lưu trữ log, ảnh,... Do đó để môi trường gốc truy cập được vào file system của ứng dụng chạy trong Docker thì ta cần tới Volume
 
 Dùng Volume để môi trường gốc có thể nói cho Docker biết rằng: nếu anh có sinh ra file log mới thì anh nhớ lưu cho anh xong thì nhớ tạo 1 "hình chiếu" của file log cho tôi nhé, khi tôi sửa/xóa ở bên tôi (bên ngoài), hoặc anh sửa/xóa ở bên anh thì file log đó đều phải mất ở cả 2 môi trường (gọi đúng thuật ngữ thì là mount từ môi trường ngoài vào trong Docker)
+
+## ADD 
+
+Dùng để copy các file, folder vào trong filesystem của image
+
+## MAINTAINER
+
+Một optinal dùng để đặt tên cho tác giả của Dockerfile mà bạn đang viết
+
+## RUN
+
+Dùng để thực thi một câu lệnh nào đó trong quá trình build image 
+
+## CMD
+Để thực thi một câu lệnh nào đó trong quá trình bật container
+
+Mỗi Dockerfile chỉ có một câu lệnh CMD, nếu như có nhiều hơn một câu lệnh CMD thì chỉ có một câu lệnh CMD cuối cùng được thực thi. 
+CÓ một câu hỏi đặt ra là nếu muốn khởi động nhiều ứng dụng khi start container thì làm thế nào ? câu trả lời đó là sử dụng ENTRYPOINT
+
+## ENDTRYPOINT
+
+DÙng để thực thi một số câu lệnh tỏng quá trình start container, những câu lệnh này sẽ được viết trong file `.sh`
+
+## COPY 
+
+Dùng để copy các file, folder vào trong filesystem của container
+
+## ENV
+
+Dùng để đặt biến môi trường và sử dụng trong quá trình build Image
+
+## EXPOSE
+
+Dùng để chỉ định các port mà container dùng khi chạy
+
+## FORM
+
+CÓ thể hiểu đây là trung tâm mà ta sẽ sử dụng nó làm base cho các action phía sau. Một Dockerfile hợp lệ phải bắt đầu bằng lệnh FORM. 
+
+## USER 
+
+Thiết lập user và tùy chọn nhóm user để sử dụng khi chạy image với RUN, CMD, ENTRYPOINT
+
+## WORKDIR
+
+Thiết lập thư mục làm việc cho các lệnh RUN, CMD, ENTRYPOINT. Nếu WORKDIR không tồn tại, nó sẽ được tạo ngay cả khi nó không được sử dụng trong bất kì Dockerfile nào 
+
+## Kết luận
+
+Qua bài viết này mình đã giới thiệu về khái niệm docker, lợi ích của docker mang lại, các lệnh cơ bản để xây dựng trong Dockerfile
+
+Trong bài sau mình sẽ thực hành tạo một Dockerfile để build cho project Laravel 
