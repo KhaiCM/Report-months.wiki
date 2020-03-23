@@ -85,3 +85,22 @@ Một số mã YAML mà theme Beautiful Jekyll hỗ trợ:
 |`css`|Danh sách các file css local (trong cùng repository Github)|
 |`ex-css`|Danh sách các file css nhúng từ ngoài|
 |`googlefonts`|	Danh sách Google Fonts được sử dụng (vd. ["Roboto"])|
+
+Nếu các bạn chưa tự tin tạo một bải mới thì có thể sửa một bài bất kì trong các bài viết có sẵn để test các cứ pháp trước, nhớ commit lại để github update 
+
+Tiếp theo là phần mà mình chưa có điều kiện thử nhưng có tìm hiểu kĩ và hỏi nhiều người thì thấy đúng nên có note lại để sau có thể sử dụng 
+
+## Trỏ tên miền
+
+Để trỏ tên miền bạn cần làm 2 việc: tạo CNAME file ở repo và set DNS trong trang quản trị tên miền
+
+ví dụ nếu bạn có một tên miền là cuibap.xyz(đây là tên miền blog của thầy mình =))) thì bạn có thể điền tên miền đó vào file CNAME, không cần www hay http
+
+## DNS<br>
+Đừng nhập vào chỗ NS mà phải là DNS
+Tạo 4 bản ghi (record) DNS như sau:
+![alt](https://s3-ap-southeast-1.amazonaws.com/kipalog.com/4ms95tylwm_image.png)
+
+|Host record||Type|Value|
+||||
+||||
