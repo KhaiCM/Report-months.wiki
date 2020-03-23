@@ -30,7 +30,8 @@ Jekyll hiện tại có hỗ trợ rất nhiều themes hay ho, các bạn nếu
 
 Bạn quay lại trang chủ tài khoản github của mình và truy cập vào folder vừa được Fork, sau đó vào setting của dự án đổi tên dự án lại thành tên github của bạn với đuôi `.github.io`
 
-sau đó bạn kéo xuống dưới phần Github Page, tại đây bạn sẽ thấy một thông báo ` Your site is published at https://khaicm.github.io/`, sau đó bạn truy cập vào trang như thông báo sẽ thấy một trang log hiện ra rồi đấy, nếu bạn tủy cập vào mà thấy thông báo 404 thì cũng đừng lo vì có thể github chưa cập nhật kịp và bạn thì nhanh quá thôi :)).
+sau đó bạn kéo xuống dưới phần Github Page, tại đây bạn sẽ thấy một thông báo ` Your site is published at https://khaicm.github.io/`, sau đó bạn truy cập vào trang như thông báo sẽ thấy một trang log hiện ra rồi đấy, nếu bạn truy cập vào mà thấy thông báo 404 thì cũng đừng lo vì có thể github chưa cập nhật kịp và bạn thì nhanh quá thôi :)).
+
 Tuy nhiên đây mới chỉ là một trang với nội dung mẫu đã được xây dựng trước, công việc bây giờ là chúng ta cần chỉnh sửa lại nội dung để biến nó thành của bản thân mình. Nhưng trước tiên chúng ta cần nắm bắt được chức năng của các folder nhỏ có trong dự án đã, sau đây mình sẽ giải thích chức năng một số folder mà mình nắm được: 
 
 - `includes`: Thư mục chứa các file được gọi đến để bổ sung cho các file khác.                
