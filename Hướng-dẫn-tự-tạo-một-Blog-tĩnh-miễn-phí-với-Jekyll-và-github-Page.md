@@ -4,14 +4,19 @@ Sau đó mình có tìm hiểu thì thấy cách tạo blog bằng Jekyll này r
 
 ## Tìm hiểu Jekyll là gì, ưu điểm của nó
 
-Jekyll là một phần mềm được viết trên Ruby giúp tạo ra các website tĩnh một cách nhanh chóng. Nói một cách chính xác thì nó là `text transformation engine` hay công cụ chuyển đổi text. Điều này nghĩa là nó có thể hiển thị các file HTML, Markdown ra trình duyệt mà không phải theo cách thông thường là ta cần phải biên dịch tất cả các file sang mã html rồi mới upload lên máy chủ lưu trữ. Đây là một công cụ không mạnh mẽ như WordPress, khá khó khăn trong lần đầu sử dụng nhưng lại có hiệu suất làm việc vượt trội hoàn toàn.
+Jekyll là một phần mềm được viết trên Ruby giúp tạo ra các website tĩnh một cách nhanh chóng. Nói một cách chính xác thì nó là `text transformation engine` hay công cụ chuyển đổi text. Điều này nghĩa là nó có thể hiển thị các file HTML, Markdown ra trình duyệt mà không phải theo cách thông thường là ta cần phải biên dịch tất cả các file sang mã html rồi mới upload lên máy chủ lưu trữ. 
+
+Đây là một công cụ không mạnh mẽ như WordPress, khá khó khăn trong lần đầu sử dụng nhưng lại có hiệu suất làm việc vượt trội hoàn toàn.
 
 Vì là một website tĩnh nên mọi nội dung hiển thị lên sẽ phải lưu vào source code của blog mà không sử dụng database. Với cách làm này thì có thể giúp ngay cả những người không biết nhiều về công nghệ hay những lập trình viên không chuyên về Backend cũng có thể làm việc được một cách đơn giản. 
+
 Điều quan trọng nữa là nó hoàn toàn miễn phí, vì được hỗ trợ bởi github, thông qua tên miền github.io tuy nhiên nó cũng hỗ trợ dùng tên miền mà bạn mong muốn.
 
 ## Chuẩn bị
 
-Để có thể bắt đầu xây dựng một trang blog bằng Jekyll thì điều bắt buộc đầu tiên là bạn cần có một tài khoản Github, với DEVs thì hiển nhiên phải có để làm việc rồi tuy nhiên nếu không phải DEVs thì bạn cần phải tạo một tài khoản trên trang [#Github](https://github.com/). Các bạn nên tạo cái tên nào dễ nhớ hoặc hay hay một chút vì tên đó sau này sẽ trở thành tên miền để truy cập vào Blogs của mình, ví dụ tên github của mình là KhaiCM thì sau đó tên miền để truy cập vào Blogs của mình sẽ là [KhaiCM.github.io] 
+Để có thể bắt đầu xây dựng một trang blog bằng Jekyll thì điều bắt buộc đầu tiên là bạn cần có một tài khoản Github, với DEVs thì hiển nhiên phải có để làm việc rồi, tuy nhiên nếu không phải DEVs thì bạn chỉ cần tạo một tài khoản trên trang [#Github](https://github.com/), tài khoản được tạo miễn phí bằng email. 
+
+Các bạn nên tạo cái tên nào dễ nhớ hoặc hay hay một chút vì tên đó sau này sẽ trở thành tên miền để truy cập vào Blogs của mình, ví dụ tên github của mình là KhaiCM thì sau đó tên miền để truy cập vào Blogs của mình sẽ là [KhaiCM.github.io] 
 
 Hiểu biết và dùng được ngôn ngữ Markdown vì đây là ngôn ngữ chủ yếu để làm việc với Jekyll, Đây là điều bắt buộc nhé, nếu bạn chưa biết dùng Markdown thì có thể học tại [www.markdowntutorial.com](https://www.markdowntutorial.com/), ngoài ra nếu muốn hướng dẫn bằng tiếng việt các bạn có thể gg, trên mạng rất nhiều tài liệu 
 
