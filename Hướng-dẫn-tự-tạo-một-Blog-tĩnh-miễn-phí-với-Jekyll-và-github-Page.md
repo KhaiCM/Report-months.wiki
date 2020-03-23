@@ -1,4 +1,6 @@
-Dạo ngần đây mình hay có thói quen lướt mạng đọc các bài blog về công nghệ khi rảnh rỗi rất nhiều, và trong một lần lướt đó mình có vô tình đọc được một bài viết trển một blog có rất nhiều bài hay ghi tác giả là anh Lead dự án mình đang làm, mình có hỏi a ý làm cái blog bằng công nghệ gì thì được a ấy chỉ có là cái blog đó được a ấy làm bằng Jekyll. Sau đó mình có tìm hiểu thì thấy cách tạo blog bằng Jekyll này rất hay nên trong bài này mình muốn chia sẻ hướng dẫn cách tạo một blog miễn phí bằng Jekyll và Github Page. Với cách tạo Blog bằng Jekyll này sẽ giúp các bạn tạo ra một trang blog đơn  giản nhanh chóng, miễn phí, phục vụ nhu cầu lưu lại các thông tin  mà các bạn tìm hiểu được và chia sẻ nó với mọi người mà không cần phải mất tiền phí duy trì trang web đó vì nó được hỗ trọ bởi Github, chỉ cần bạn có một tài khoản github là được. Thôi không dài dòng nữa chúng ta sẽ đi vào tìm hiểu và xây dựng một trang blog cho bản thân nào =))
+Dạo ngần đây mình hay có thói quen lướt mạng đọc các bài blog về công nghệ khi rảnh rỗi và trong một lần lướt đó mình có vô tình đọc được một bài viết trển một blog, có rất nhiều bài hay ghi tác giả là anh Lead dự án mình đang làm, mình có hỏi a ý làm cái blog đó bằng công nghệ gì thì được a ấy chỉ là cái blog đó được a ấy làm bằng Jekyll. 
+
+Sau đó mình có tìm hiểu thì thấy cách tạo blog bằng Jekyll này rất hay nên trong bài này mình muốn chia sẻ hướng dẫn cách tạo một blog miễn phí bằng Jekyll và Github Page. Với cách tạo Blog bằng Jekyll này sẽ giúp các bạn tạo ra một trang blog đơn  giản nhanh chóng, miễn phí, phục vụ nhu cầu lưu lại các thông tin  mà các bạn tìm hiểu được và chia sẻ nó với mọi người mà không cần phải mất tiền phí duy trì trang web đó vì nó được hỗ trợ bởi Github, chỉ cần bạn có một tài khoản github là được. Thôi không dài dòng nữa chúng ta sẽ đi vào tìm hiểu và xây dựng một trang blog cho bản thân nào =))
 
 ## Tìm hiểu Jekyll là gì, ưu điểm của nó
 
@@ -102,5 +104,17 @@ Tạo 4 bản ghi (record) DNS như sau:
 ![alt](https://s3-ap-southeast-1.amazonaws.com/kipalog.com/4ms95tylwm_image.png)
 
 |Host record||Type|Value|
-||||
-||||
+|@|A|185.199.108.153|
+|@|A|185.199.108.153|
+|@|A|185.199.108.153|
+|@|A|185.199.108.153|
+|www|CNAME|yourname.github.io|
+
+## Một số link mà bạn cần quan tâm để có thể làm việc với Jekyll
+
+- trang chủ của theme [Beautiful Jekyll](https://deanattali.com/beautiful-jekyll/)
+- trang chủ của Jekyll: [https://jekyllrb.com](https://jekyllrb.com/)
+- Github Page: [https://jekyllrb.com](https://jekyllrb.com/)
+
+Trên đây là hướng dẫn hết sức cơ bản về việc sử dụng Jekyll và theme Beautiful Jekyll để tạo website. nó đơn giản với tất cả mọi người để có thể tự tạo cho mình một nơi để có thể tự mình viết bài, Note lại những điều hay ho mà mình tìm hiểu được và cũng có thể Share được với mọi người một cách nhanh chóng. Hẹn gặp lại các bạn trong bài viết tiếp theo nhé!
+ 
