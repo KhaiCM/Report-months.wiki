@@ -19,4 +19,64 @@ Có hiểu biết cơ bản về HTML, CSS, SASS thì tốt, nó sẽ giúp các
 
 Jekyll hiện tại có hỗ trợ rất nhiều themes hay ho, các bạn nếu muốn tìm hiểu có thể truy cập vào [ jekyllthemes.org]( jekyllthemes.org), tuy nhiên Với các bạn mới làm quen với Jekyll thì nên sử dụng theme [Beautiful Jekyll](https://deanattali.com/beautiful-jekyll/) đây là theme rất cơ bản để có thể tạo blog với Jekyll, hiện tại mình cũng đang dùng theme này, nếu các bạn muốn tìm hiểu về source code của dự án này thì có thể truy cập vào Github [beautiful-jekyll](https://github.com/daattali/beautiful-jekyll) để đọc code 
 
-Để bắt đầu thì chúng ta sẽ cần truy cập vào tài khoản github đã tạo sau đó truy cập vào mã nguồn của beautiful-jekyll mà mình đã nói ở trên [beautiful-jekyll](https://github.com/daattali/beautiful-jekyll.) sau đó click vào nút Fork ở góc trên cùng bên phải màn hình sau đó sẽ xuất hiện một hộp thoại bạn chỉ cần click vào nút refresh, lúc này dự án đã được Fork về github của bạn, bạn quay lại trang chủ tài khoản github của mình và truy cập vào folder vừa được Fork, 
+Để bắt đầu thì chúng ta sẽ cần truy cập vào tài khoản github đã tạo sau đó truy cập vào mã nguồn của beautiful-jekyll mà mình đã nói ở trên [beautiful-jekyll](https://github.com/daattali/beautiful-jekyll.) sau đó click vào nút Fork ở góc trên cùng bên phải màn hình sau đó sẽ xuất hiện một hộp thoại bạn chỉ cần click vào nút refresh, lúc này dự án đã được Fork về github của bạn
+
+Bạn quay lại trang chủ tài khoản github của mình và truy cập vào folder vừa được Fork, sau đó vào setting của dự án đổi tên dự án lại thành tên github của bạn với đuôi `.github.io`
+
+sau đó bạn kéo xuống dưới phần Github Page, tại đây bạn sẽ thấy một thông báo ` Your site is published at https://khaicm.github.io/`, sau đó bạn truy cập vào trang như thông báo sẽ thấy một trang log hiện ra rồi đấy, nếu bạn tủy cập vào mà thấy thông báo 404 thì cũng đừng lo vì có thể github chưa cập nhật kịp và bạn thì nhanh quá thôi :)).
+Tuy nhiên đây mới chỉ là một trang với nội dung mẫu đã được xây dựng trước, công việc bây giờ là chúng ta cần chỉnh sửa lại nội dung để biến nó thành của bản thân mình. Nhưng trước tiên chúng ta cần nắm bắt được chức năng của các folder nhỏ có trong dự án đã, sau đây mình sẽ giải thích chức năng một số folder mà mình nắm được: 
+
+- `includes`: Thư mục chứa các file được gọi đến để bổ sung cho các file khác.                
+  Ví dụ `{% include file.ext %}` sẽ gọi đến `_include/file.ext` 
+- `_layouts`: Các cấu trúc trang sử dụng trong các trang, các bài viết trên blog của bạn, đây là nơi chứa template cho các bài viết của bạn. Một bài viết muốn dùng layout thì chỉ cần bổ sung cú pháp `YAML Front Matter` vào là xong. Nội dung file để chèn vào template được định nghĩa trong thẻ liquid `{{ content }}`. 
+
+- `_posts`: Đây là nơi chứa nội dung các bài post của bạn. Jekyll hiện tại chỉ hỗ trợ một định dạng tên duy nhất là `YEAR-MONTH-DAY-title.MARKUP`.
+
+- `css, js`: Đây là nơi sẽ chứa các tập tin css, js tùy biến giao diện cho websitr của bạn 
+
+- `_config.yml`: Đây là file cấu hình của Jekyll. trong này chứa các tùy trỉnh cho trang web của bạn. 
+
+- `index.html`: Đây là trang chủ của website.
+
+- `about.md`: Đây là trang giới thiệu bà bản thân.
+
+# Edit lại file `_config.yml`
+
+Theo như giới thiệu ban đầu thì đây là file cấu hình. Trong này có chứa các cấu hình như: Tên, Link avatar, link social, số bài viết trên một trang, mô tả trang, ngoài ra còn rất nhiều thứ khác nếu bạn muốn tìm hiểu thì có thể đọc trong các comment họ đã chú thích sẵn trong file rồi đó, các bạn chỉ cần click vào biểu tượng chiếc bút ở trên cùng của file bên phải và sửa sau đó để lưu lại các bạn tiến hành commit lại trên git để thử 
+
+# Tiến hành xây dựng viết bài trong blog 
+
+Bạn có thể tạo trang, viết bài bằng file Markdown, HTML, Maz Liquid templating, tuy nhiên có vài điểm cần lưu ý về cấu trúc: 
+
+- Tên bài viết nên đặt theo kiểu yyyy-mm-dd-ten-bai-viet.md. - đặt tên file thì tháng trước ngày sau, ghi nhầm là post không hiện ra được.
+ Ví dụ : 2020-03-23-huong-dan-xay-dung-website-voi-jekyll.md
+
+- Đầu mỗi file bài viết (trang) sẽ có các mã YAML chứa thông tin bài viết (trang) đó. Mã này được viết giữa hai dòng chứa ba gạch nối (-).
+```
+---
+<mã YAML>
+---
+```
+
+với file có nội dung 
+
+```
+---
+layout: post
+title:  "Hướng dẫn tạo website cá nhân với Jekyll và Github Page"
+---
+```
+Để tập tin của bạn được Jekyll biên dịch, nó bắt buộc phải có phần khởi đầu như trên. Mặc định Jekyll sẽ kiểm tra tất cả các file bạn ghi ra. Nếu bạn không cho nó khởi đầu như trên, nó sẽ được copy/paste nguyên si vào trong thư mục `_site`. Đây là trường hợp với các file `CSV`, `HTML` (không có thẻ liquid), `CSS`, `Javascript` thuần. Trong trường hợp bạn bổ sung cho nó `YAML Front Matter`, Jekyll sẽ biên dịch nó. `SASS`, `SCSS` sẽ được biên dịch ra `CSS`, `CofeeScript` sẽ được biên dịch ra `Javascript`, markdown, các thẻ liquid trong file HTML sẽ được biên dịch ra HTML thuần. Các tham số ghi ở đầu sẽ được hiểu như các tham số setting, biến cho việc biên dịch. (Bạn có thể thấy hơi phiền phức khi chèn 2 dòng vô nghĩa lên trên đầu các file `SASS`, `SCSS`, `CoffeeScript` chỉ để Jekyll hiểu và biên dịch nó. Tuy nhiên đây là luật của Jekyll, không thể làm trái được.)
+
+Một số mã YAML mà theme Beautiful Jekyll hỗ trợ:
+
+|Parameter| Mô tả|
+|:---------|:------|
+|`title`|Tiêu đề trang / bài viết|
+|:------|:-----------------------|
+|`subtitle`|Tiêu đề phụ (hiện dưới tiêu đề chính)|
+|:------|:-----------------------|
+|:------|:-----------------------|
+|:------|:-----------------------|
+|:------|:-----------------------|
+|:------|:-----------------------|
