@@ -1,3 +1,5 @@
+# TÌm hiểu Sự khác biệt giữa lệnh apt và apt get trong ubuntu
+
 Một trong những tính năng mới đáng chú ý của Ubuntu 16.04 là 'giới thiệu' lệnh apt . Thực tế là phiên bản ổn định đầu tiên của apt đã được phát hành vào năm 2014 nhưng mọi người bắt đầu chú ý đến nó vào năm 2016 với việc phát hành Ubuntu 16.04.
 
 Nó trở nên phổ biến để xem apt install packagethay vì thông thường apt-get install package. Cuối cùng, nhiều bản phân phối khác theo bước chân của Ubuntu và bắt đầu khuyến khích người dùng sử dụng apt thay vì apt-get.
